@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="236" viewBox="0 0 1000 236">
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1" fill="#324056"/></pattern><radialGradient id="gl"><stop stop-color="#8bbaff" stop-opacity="0"/><stop offset="1" stop-color="#8bbaff" stop-opacity="0"/></radialGradient><linearGradient id="edge"><stop stop-color="#8bbaff"/><stop offset=".55" stop-color="#70c4ff"/><stop offset="1" stop-color="#b39aff"/></linearGradient><clipPath id="clip"><rect width="1000" height="236" rx="10"/></clipPath></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif}.code{font-family:Menlo,Consolas,monospace}@media(prefers-reduced-motion:no-preference){.float{animation:lift 4s ease-in-out infinite}.run{animation:flow 4s linear infinite}.blink{animation:blink 2.4s ease-in-out infinite}@keyframes lift{50%{transform:translateY(-11px)}}@keyframes flow{to{stroke-dashoffset:-360}}@keyframes blink{50%{opacity:.25}}}</style>
+<g clip-path="url(#clip)"><rect width="1000" height="236" fill="#10141c"/><rect width="1000" height="236" fill="url(#dots)" opacity=".02"/><ellipse cx="820" cy="118.0" rx="390" ry="217.12" fill="url(#gl)"/><text x="28" y="35" font-size="14" font-weight="600" fill="#94c4ff" class="code" letter-spacing="1.4">EXPERIENCE</text><path d="M495 59V171" stroke="#293343" stroke-width="1" fill="none" stroke-linecap="round" /><text x="28" y="78" font-size="21" font-weight="600" fill="#ebeff6" class="" >WordPress Developer</text><text x="333" y="77" font-size="14" font-weight="600" fill="#75debf" class="code" letter-spacing="1.4">03 YEARS</text><text x="28" y="110" font-size="18" font-weight="400" fill="#aab6ca" class="" >I built themes and plugins at RTL-Theme and</text><text x="28" y="136" font-size="18" font-weight="400" fill="#aab6ca" class="" >MihanWP, including Chatava, a commercial</text><text x="28" y="162" font-size="18" font-weight="400" fill="#aab6ca" class="" >AI assistant for WooCommerce.</text><text x="525" y="78" font-size="21" font-weight="600" fill="#ebeff6" class="" >Django Backend Developer</text><text x="830" y="77" font-size="14" font-weight="600" fill="#75debf" class="code" letter-spacing="1.4">ZOOMA</text><text x="525" y="110" font-size="18" font-weight="400" fill="#aab6ca" class="" >Our team rebuilt a WordPress store with Django</text><text x="525" y="136" font-size="18" font-weight="400" fill="#aab6ca" class="" >and Next.js. I migrated MySQL data to PostgreSQL</text><text x="525" y="162" font-size="18" font-weight="400" fill="#aab6ca" class="" >and built APIs for login, carts, returns and refunds.</text><path d="M28 183H972" stroke="#293343" stroke-width="1" fill="none" stroke-linecap="round" /><text x="28" y="216" font-size="19" font-weight="700" fill="#94c4ff" class="" >18× campaign traffic</text><text x="253" y="216" font-size="18" font-weight="400" fill="#ebeff6" class="" >I tuned queries to improve p95 latency and helped keep Zooma stable.</text></g><!-- Devicon icons: The MIT License (MIT)
+
+Copyright (c) 2015 konpa
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ --></svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="109" viewBox="0 0 1000 109">
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1" fill="#324056"/></pattern><radialGradient id="gl"><stop stop-color="#8bbaff" stop-opacity="0"/><stop offset="1" stop-color="#8bbaff" stop-opacity="0"/></radialGradient><linearGradient id="edge"><stop stop-color="#8bbaff"/><stop offset=".55" stop-color="#70c4ff"/><stop offset="1" stop-color="#b39aff"/></linearGradient><clipPath id="clip"><rect width="1000" height="109" rx="10"/></clipPath></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif}.code{font-family:Menlo,Consolas,monospace}@media(prefers-reduced-motion:no-preference){.float{animation:lift 4s ease-in-out infinite}.run{animation:flow 4s linear infinite}.blink{animation:blink 2.4s ease-in-out infinite}@keyframes lift{50%{transform:translateY(-11px)}}@keyframes flow{to{stroke-dashoffset:-360}}@keyframes blink{50%{opacity:.25}}}</style>
+<g clip-path="url(#clip)"><rect width="1000" height="109" fill="#10141c"/><rect width="1000" height="109" fill="url(#dots)" opacity=".02"/><ellipse cx="820" cy="54.5" rx="390" ry="100.28" fill="url(#gl)"/><text x="28" y="32" font-size="14" font-weight="600" fill="#94c4ff" class="code" letter-spacing="1.4">SELECTED PROJECTS</text><svg x="32" y="56" width="34" height="34" version="1.0" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" fill="#8bbaff"><path d="M59.448 0h20.93v96.88c-10.737 2.04-18.62 2.855-27.181 2.855-25.551-.001-38.87-11.551-38.87-33.705 0-21.338 14.135-35.2 36.015-35.2 3.398 0 5.98.272 9.106 1.087zm0 48.765c-2.446-.815-4.485-1.086-7.067-1.086-10.6 0-16.717 6.523-16.717 17.939 0 11.145 5.845 17.26 16.582 17.26 2.309 0 4.212-.136 7.202-.542z"/><path d="M113.672 32.321V80.84c0 16.717-1.224 24.735-4.893 31.666-3.398 6.661-7.883 10.873-17.124 15.494l-19.435-9.241c9.242-4.35 13.726-8.153 16.58-14 2.99-5.979 3.943-12.91 3.943-31.122V32.321zM92.742.111h20.93v21.474h-20.93z"/></svg>
+<text x="91" y="79" font-size="19" font-weight="700" fill="#ebeff6" class="" >Social</text><text x="239" y="79" font-size="18" font-weight="400" fill="#aab6ca" class="" >Django network with threaded replies, follows and search.</text><path d="M940 80l15 -15m-13 0h13v13" stroke="#94c4ff" stroke-width="2" fill="none" stroke-linecap="round" /></g><!-- Devicon icons: The MIT License (MIT)
+
+Copyright (c) 2015 konpa
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ --></svg>

@@ -1,19 +1,13 @@
-![Amir Karimi · Software Engineer · Python Backend Developer · Django, REST APIs and PostgreSQL](./profile.svg)
+![Amir Karimi · Software Engineer · Python Backend Developer · Django, REST APIs and PostgreSQL](./identity.svg)
 
-![From three years building WordPress themes and plugins to Python and Django backend engineering. Studying Software Engineering at Islamic Azad University.](./history.svg)
+![Three years in WordPress development, then Django at Zooma. I migrated MySQL data to PostgreSQL and helped keep the store stable through an 18× traffic spike.](./work.svg)
 
-![Zooma Online Store — I migrated MySQL data to PostgreSQL, built cart and refund APIs and tuned queries. The store stayed stable during an 18× traffic spike.](./latency.svg)
+![Python, Django, Swagger, FastAPI basics, PostgreSQL, MySQL, Redis, pytest, Docker, Linux, Nginx, Git, WordPress, PHP, JavaScript, CSS, Claude Code, OpenAI Codex and Antigravity](./kit.svg)
 
-![Python, Django, Swagger, FastAPI basics, PostgreSQL, MySQL, Redis, pytest, Docker, Linux, Nginx, Git, WordPress, PHP, JavaScript and CSS](./stack.svg)
+[![Social — Django social network with nested replies, follow controls, search and password resets. View repository](./people.svg)](https://github.com/amir-karimii/Social)
 
-![AI tools I use in development — Claude Code, OpenAI Codex and Google Antigravity](./assist.svg)
+![Chatava — My commercial WordPress assistant answers questions using site content through an LLM API.](./bot.svg)
 
-![Three projects I’ve built](./projects.svg)
+[![RTL Fixer — Chrome extension for reading Persian text alongside code. View repository](./direction.svg)](https://github.com/amir-karimii/rtl-fixer)
 
-[![Social — Django social network with nested replies, follow controls, search and password resets. View repository](./socialapp.svg)](https://github.com/amir-karimii/Social)
-
-![Chatava — My commercial WordPress assistant answers questions using site content through an LLM API.](./chatavaapp.svg)
-
-[![RTL Fixer — Chrome extension for reading Persian text alongside code. View repository](./rtlapp.svg)](https://github.com/amir-karimii/rtl-fixer)
-
-[![Connect with Amir Karimi on LinkedIn](./linkedin.svg)](https://www.linkedin.com/in/amir-mohammad-karimii/)
+[![Connect with Amir Karimi on LinkedIn](./connect.svg)](https://www.linkedin.com/in/amir-mohammad-karimii/)

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="66" viewBox="0 0 1000 66">
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1" fill="#324056"/></pattern><radialGradient id="gl"><stop stop-color="#8bbaff" stop-opacity="0"/><stop offset="1" stop-color="#8bbaff" stop-opacity="0"/></radialGradient><linearGradient id="edge"><stop stop-color="#8bbaff"/><stop offset=".55" stop-color="#70c4ff"/><stop offset="1" stop-color="#b39aff"/></linearGradient><clipPath id="clip"><rect width="1000" height="66" rx="10"/></clipPath></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif}.code{font-family:Menlo,Consolas,monospace}@media(prefers-reduced-motion:no-preference){.float{animation:lift 4s ease-in-out infinite}.run{animation:flow 4s linear infinite}.blink{animation:blink 2.4s ease-in-out infinite}@keyframes lift{50%{transform:translateY(-11px)}}@keyframes flow{to{stroke-dashoffset:-360}}@keyframes blink{50%{opacity:.25}}}</style>
+<g clip-path="url(#clip)"><rect width="1000" height="66" fill="#10141c"/><rect width="1000" height="66" fill="url(#dots)" opacity=".02"/><ellipse cx="820" cy="33.0" rx="390" ry="60.720000000000006" fill="url(#gl)"/><text x="28" y="40" font-size="17" font-weight="600" fill="#ebeff6" class="" >Software Engineering</text><text x="229" y="40" font-size="17" font-weight="400" fill="#aab6ca" class="" >Islamic Azad University   ·   2024 – 2028 (expected)</text><text x="858" y="40" font-size="18" font-weight="700" fill="#94c4ff" class="" >LinkedIn</text><path d="M940 40l13 -13m-11 0h11v11" stroke="#94c4ff" stroke-width="2" fill="none" stroke-linecap="round" /></g><!-- Devicon icons: The MIT License (MIT)
+
+Copyright (c) 2015 konpa
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ --></svg>
