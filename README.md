@@ -1,34 +1,15 @@
-![Amir Karimi — Backend Developer · Python, Django, PostgreSQL](./trace.png)
+![Amir Karimi · Python Backend Developer · Django, REST APIs and PostgreSQL](./intro.svg)
 
-I build Django backends for online stores. After three years writing WordPress themes and plugins, I got to work on the other side of a rebuild — moving a live store off WordPress.
+![Zooma Online Store — I migrated MySQL data to PostgreSQL, built cart and refund APIs and tuned queries. The store stayed stable during an 18× traffic spike.](./zooma.svg)
 
-[LinkedIn ↗](https://www.linkedin.com/in/amir-mohammad-karimii/) &nbsp; · &nbsp; [Social ↗](https://github.com/amir-karimii/Social) &nbsp; · &nbsp; [RTL Fixer ↗](https://github.com/amir-karimii/rtl-fixer)
+![Python, Django, Swagger, FastAPI basics, PostgreSQL, MySQL, Redis, pytest, Docker, Linux, Nginx, Git, WordPress, PHP, JavaScript and CSS](./tools.svg)
 
-## Zooma &nbsp; / &nbsp; Rebuilding a live store
+![My path from three years in WordPress development to Chatava and Django commerce](./path.svg)
 
-> **18× campaign traffic** &nbsp;·&nbsp; I tuned database queries to improve p95 response times and helped keep the store stable during the spike.
+[![Social — Django social network with nested replies, follow controls, search and password resets. View repository](./social.svg)](https://github.com/amir-karimii/Social)
 
-Our team replaced the WordPress storefront with Next.js and Django. I owned the Django backend and the data migration from MySQL to PostgreSQL.
+![Chatava — My commercial WordPress assistant answers questions using site content through an LLM API.](./chatava.svg)
 
-| Layer | What I worked on |
-| :--- | :--- |
-| **Data** | Designed models with the team, managed schema changes and moved the store’s data into PostgreSQL. |
-| **API** | Built endpoints for one-time passcodes, carts, returns, refunds and the admin dashboard. |
-| **Delivery** | Wrote unit tests, documented the API with Swagger and fixed production bugs as we rolled out features in phases. |
+[![RTL Fixer — Chrome extension for reading Persian text alongside code. View repository](./rtl.svg)](https://github.com/amir-karimii/rtl-fixer)
 
-## Selected projects
-
-**[Social ↗](https://github.com/amir-karimii/Social)** &nbsp; `Python` `Django`  
-A social network built with Django’s class-based views. People can follow each other, search posts and reply in nested threads. I also built the permission checks and email password reset flow.
-
-**Chatava** &nbsp; `PHP` `WordPress` `LLM API`  
-I shipped a commercial WordPress plugin that answers visitors’ questions using content from the site they’re browsing.
-
-**[RTL Fixer ↗](https://github.com/amir-karimii/rtl-fixer)** &nbsp; `Chrome extension`  
-A small fix for reading translated technical pages in Persian. It aligns Persian text to the right while keeping code blocks left-to-right.
-
-## Toolkit
-
-**APIs** &nbsp; Django REST Framework · JWT · OpenAPI  
-**Data & background jobs** &nbsp; Django ORM · PostgreSQL · MySQL · Redis · Celery  
-**Testing & deployment** &nbsp; pytest · Docker · Linux · Nginx · Gunicorn · Git
+[![Connect with Amir Karimi on LinkedIn](./contact.svg)](https://www.linkedin.com/in/amir-mohammad-karimii/)

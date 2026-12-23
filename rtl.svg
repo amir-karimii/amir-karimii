@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="183" viewBox="0 0 1000 183">
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1" fill="#324056"/></pattern><radialGradient id="gl"><stop stop-color="#ffbb75" stop-opacity=".17"/><stop offset="1" stop-color="#ffbb75" stop-opacity="0"/></radialGradient><linearGradient id="edge"><stop stop-color="#64f4cb"/><stop offset=".55" stop-color="#70c4ff"/><stop offset="1" stop-color="#b39aff"/></linearGradient><clipPath id="clip"><rect width="1000" height="183" rx="24"/></clipPath></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif}.code{font-family:Menlo,Consolas,monospace}@media(prefers-reduced-motion:no-preference){.float{animation:lift 4s ease-in-out infinite}.run{animation:flow 4s linear infinite}.blink{animation:blink 2.4s ease-in-out infinite}@keyframes lift{50%{transform:translateY(-11px)}}@keyframes flow{to{stroke-dashoffset:-360}}@keyframes blink{50%{opacity:.25}}}</style>
+<g clip-path="url(#clip)"><rect width="1000" height="183" fill="#0b1020"/><rect width="1000" height="183" fill="url(#dots)" opacity=".43"/><ellipse cx="820" cy="91.5" rx="390" ry="168.36" fill="url(#gl)"/><rect x="37" y="38" width="105" height="107" rx="24" fill="#141f34" stroke="#304159"/><g transform="translate(0 -17)"><path d="M60 84h60M78 101h42M60 118h60M86 135h34" stroke="#ffbb75" stroke-width="4" fill="none" stroke-linecap="round" /></g><text x="173" y="47" font-size="17" font-weight="700" fill="#ffbb75" class="code" >CHROME EXTENSION</text><text x="171" y="91" font-size="38" font-weight="700" fill="#f4f6ff" class="" >RTL Fixer</text><text x="173" y="128" font-size="22" font-weight="400" fill="#abbad1" class="" >Persian text reads right to left on translated pages.</text><text x="173" y="157" font-size="22" font-weight="400" fill="#abbad1" class="" >Code blocks keep their original direction.</text><path d="M910 73l32 -32m-26 0h26v26" stroke="#ffbb75" stroke-width="4" fill="none" stroke-linecap="round" /></g><!-- Devicon icons: The MIT License (MIT)
+
+Copyright (c) 2015 konpa
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ --></svg>
