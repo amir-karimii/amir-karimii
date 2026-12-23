@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="146" viewBox="0 0 1000 146">
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1" fill="#324056"/></pattern><radialGradient id="gl"><stop stop-color="#b4fa76" stop-opacity=".08"/><stop offset="1" stop-color="#b4fa76" stop-opacity="0"/></radialGradient><linearGradient id="edge"><stop stop-color="#b4fa76"/><stop offset=".55" stop-color="#70c4ff"/><stop offset="1" stop-color="#b39aff"/></linearGradient><clipPath id="clip"><rect width="1000" height="146" rx="13"/></clipPath></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif}.code{font-family:Menlo,Consolas,monospace}@media(prefers-reduced-motion:no-preference){.float{animation:lift 4s ease-in-out infinite}.run{animation:flow 4s linear infinite}.blink{animation:blink 2.4s ease-in-out infinite}@keyframes lift{50%{transform:translateY(-11px)}}@keyframes flow{to{stroke-dashoffset:-360}}@keyframes blink{50%{opacity:.25}}}</style>
+<g clip-path="url(#clip)"><rect width="1000" height="146" fill="#090e10"/><rect width="1000" height="146" fill="url(#dots)" opacity=".42"/><ellipse cx="820" cy="73.0" rx="390" ry="134.32" fill="url(#gl)"/><text x="31" y="91" font-size="78" font-weight="800" fill="#b4fa76" class="" >18×</text><text x="215" y="51" font-size="18" font-weight="600" fill="#b4fa76" class="code" >CAMPAIGN TRAFFIC  /  ZOOMA</text><text x="215" y="86" font-size="23" font-weight="400" fill="#f4f6ff" class="" >I tuned database queries to improve p95 latency.</text><text x="215" y="117" font-size="23" font-weight="400" fill="#f4f6ff" class="" >The store stayed stable through the spike.</text><path d="M765 94h35l18 -25 16 31 29 -71 22 86 19 -42 12 21h52" stroke="#344762" stroke-width="2" fill="none" stroke-linecap="round" /><path d="M765 94h35l18 -25 16 31 29 -71 22 86 19 -42 12 21h52" stroke="#b4fa76" stroke-width="3" fill="none" stroke-linecap="round" class="run" stroke-dasharray="11 169"/></g><!-- Devicon icons: The MIT License (MIT)
+
+Copyright (c) 2015 konpa
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ --></svg>
